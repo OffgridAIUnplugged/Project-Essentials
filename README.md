@@ -41,6 +41,22 @@ Learn at your own pace using video lessons, written instructions, AI tutor promp
 
 [Download Project Essentials v1.0](./P008_Project_Essentials_v1.0.zip)
 
+
+
 ### Watch Our Introduction
 
-[Are You Ready for a Cyber Outage
+[Are You Ready for a Cyber Outage? – Class 00](https://youtu.be/S-LudE2yQBk)
+
+### Your Learning Outcome
+
+Two independent projects, four learning checkpoints and reusable local project records.
+
+### Repository Status
+
+Private pending quality, security and licensing reviews.
+
+### Contact
+
+offgridaiunplugged@gmail.com
+
+Copyright © 2026 Offgrid AI Unplugged. All rights reserved.
