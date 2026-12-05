@@ -53,7 +53,7 @@ Two independent projects, four learning checkpoints and reusable local project r
 
 ### Repository Status
 
-Private pending quality, security and licensing reviews.
+Public pilot — Version 1.0. Available for free personal learning under the [Learner Usage License](./LICENSE.md). Learner feedback is welcome.
 
 ### Contact
 
