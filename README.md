@@ -22,29 +22,25 @@ Make artificial intelligence, personal project management, education and digital
 
 ### Getting Started
 
-Start with your existing computer, a simple text editor and an AI assistant. No expensive equipment is required to begin.
+Start with your existing computer, a simple text editor and an AI assistant. No expensive equipment or paid AI subscription is required to begin.
 
-### Training Program
+### Training Program — Version 1.0
 
-| Class | Subject |
-|---|---|
-| 00 | Introduction and getting started |
-| 01 | Hardware and computer readiness |
-| 02 | Local project records |
-| 03 | Project continuity and recovery |
+| Class | Subject | Learning Time |
+|---|---|---|
+| 00 | Start one project | 20–30 minutes |
+| 01 | Resume your project | 20–30 minutes |
+| 02 | Build reusable project records | 35–50 minutes |
+| 03 | Create and resume a second project | 30–45 minutes |
 
-Additional classes and practical workshops are under development.
+Total estimated learning time: 105–155 minutes.
+
+Learn at your own pace using video lessons, written instructions, AI tutor prompts and reusable project templates.
+
+### Training Materials
+
+[Download Project Essentials v1.0](./P008_Project_Essentials_v1.0.zip)
 
 ### Watch Our Introduction
 
-[Are You Ready for a Cyber Outage? – Class 00](https://youtu.be/S-LudE2yQBk)
-
-### Repository Status
-
-This repository is currently private and under development. Training materials, templates and supporting resources will be released following quality, security and licensing reviews.
-
-### Contact
-
-offgridaiunplugged@gmail.com
-
-Copyright © 2026 Offgrid AI Unplugged. All rights reserved.
+[Are You Ready for a Cyber Outage
