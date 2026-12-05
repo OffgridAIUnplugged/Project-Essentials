@@ -4,6 +4,25 @@
 
 **Independent by design. Connected by choice.**
 
+## Start Your Free Training
+
+[Download Project Essentials v1.1.5](./P008_Project_Essentials_v1.1.5.zip)
+
+### How to Get Started
+
+1. Click the download link above.
+2. Click the download icon on GitHub.
+3. Open your Downloads folder.
+4. Right-click the ZIP file and select Extract All.
+5. Open the extracted folder.
+6. Double-click START_HERE.html.
+7. Click Let's get started.
+8. Follow the slideshow and click Next to begin your first class.
+
+No software installation, PowerPoint or paid AI subscription is required.
+
+The training portal, slideshow and written materials work offline. Online AI assistants and YouTube videos require internet access.
+
 ### Our Mission
 
 Make artificial intelligence, personal project management, education and digital independence practical, affordable and accessible to everyone.
@@ -20,11 +39,7 @@ Make artificial intelligence, personal project management, education and digital
 - Affordable technology and computer reuse
 - Small business continuity
 
-### Getting Started
-
-Start with your existing computer, a simple text editor and an AI assistant. No expensive equipment or paid AI subscription is required to begin.
-
-### Training Program — Version 1.0
+### Training Program
 
 | Class | Subject | Learning Time |
 |---|---|---|
@@ -35,13 +50,7 @@ Start with your existing computer, a simple text editor and an AI assistant. No 
 
 Total estimated learning time: 105–155 minutes.
 
-Learn at your own pace using video lessons, written instructions, AI tutor prompts and reusable project templates.
-
-### Training Materials
-
-[Download Project Essentials v1.0](./P008_Project_Essentials_v1.0.zip)
-
-
+Learn at your own pace using interactive slides, guided exercises, AI tutor prompts and reusable project templates.
 
 ### Watch Our Introduction
 
@@ -53,7 +62,11 @@ Two independent projects, four learning checkpoints and reusable local project r
 
 ### Repository Status
 
-Public pilot — Version 1.0. Available for free personal learning under the [Learner Usage License](./LICENSE.md). Learner feedback is welcome.
+Public pilot — Version 1.1.5.
+
+Available for free personal learning under the [Learner Usage License](./LICENSE.md).
+
+Learner feedback is welcome. Additional classes and video demonstrations are planned.
 
 ### Contact
 
